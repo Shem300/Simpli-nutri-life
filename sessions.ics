@@ -79,4 +79,19 @@ DESCRIPTION:Simpli Nutri-Life tonight at 6 pm
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:simpli-nutri-life-2026-week6@simplinutrilife.com
+DTSTAMP:20261202T220000Z
+DTSTART:20261202T230000Z
+DTEND:20261203T003000Z
+SUMMARY:Simpli Nutri-Life Cooking Program (Week 6)
+LOCATION:Vaughan Community Health Centre\, 9401 Jane St\, Suite 106 (Entrance A)\, Maple\, ON L6A 4H7
+DESCRIPTION:Weekly cooking and nutrition session. Details and recipes: https://simplinutrilife.com/
+URL:https://simplinutrilife.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Simpli Nutri-Life tonight at 6 pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
